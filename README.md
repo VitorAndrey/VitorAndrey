@@ -1,4 +1,5 @@
-<img width="1584" height="396" alt="Banner" src="https://github.com/user-attachments/assets/4e55de0e-5fa3-41ea-8395-b84b611eeab3" />
+<img width="1056" height="264" alt="image" src="https://github.com/user-attachments/assets/f5459d22-8a12-45d5-a61b-763b3d946b5c" />
+
 
 <br />
 
