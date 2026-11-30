@@ -1,5 +1,4 @@
-<img width="1056" height="180" alt="image" src="https://github.com/user-attachments/assets/f5459d22-8a12-45d5-a61b-763b3d946b5c" />
-
+<img width="1584" height="396" alt="Banner" src="https://github.com/user-attachments/assets/4e55de0e-5fa3-41ea-8395-b84b611eeab3" />
 
 <br />
 
@@ -10,9 +9,18 @@
 ### ✨ Sobre mim
 
 Atuo desde 2022 com aplicações web/mobile e sistemas empresariais, do modelo de dados ao deploy. Arquitetei
-plataformas de gestão que registraram mais de R$ 2 milhões em operações financeiras e liderei o
+plataformas de gestão que registraram mais de R$ 2 milhões de faturamento em operações financeiras e liderei o
 desenvolvimento de um sistema interno em uma operadora de saúde, modernizando sistemas em PHP e Oracle
 com TypeScript, React, Node.js e PostgreSQL, testes automatizados, análise de dados e relatórios gerenciais.
+
+
+<br />
+
+### 🎓 Formação
+
+- Pós-graduação em Ciência de Dados e Inteligência Artificial, FASUL (em andamento, previsão 2027)
+- Pós-graduação em Engenharia de Software, FASUL (em andamento, previsão 2027)
+- Análise e Desenvolvimento de Sistemas, Cruzeiro do Sul (concluído em 2026)
 
 
 <br />
@@ -29,11 +37,13 @@ com TypeScript, React, Node.js e PostgreSQL, testes automatizados, análise de d
 ### 🛠️ Linguagens & Ferramentas
 
 <p align="left">
-  <img height="100" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,tailwind,postgres,mongodb,prisma,docker,linux,redis,git,figma,expo" />
+  <img src="https://skillicons.dev/icons?i=ts,js,php,react,nextjs,expo,tailwind,figma,nodejs,nestjs,prisma,jest,vitest,postgres,mysql,mongodb,docker,linux,aws,githubactions,vercel,cloudflare,git,github&perline=12" />
 </p>
 
 <br />
 
-### ⭐ GitHub Stats
+### 📊 Contribuições no último ano
 
-[![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VitorAndrey&hide=css,html&layout=compact&langs_count=8&card_width=400&title_color=1A61E7&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true)](https://github.com/VitorAndrey)
+<p align="left">
+  <img alt="Gráfico de contribuições do Vitor Andrey, incluindo repositórios privados" src="https://ghchart.rshah.org/26a641/VitorAndrey" />
+</p>
